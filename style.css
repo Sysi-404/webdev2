@@ -1,0 +1,160 @@
+/* Voisilmä – design tokens */
+:root {
+    --color-page: #fbf4ee;
+    --color-surface: #fffaf6;
+    --color-text: #3b1f2b;
+    --color-heading: #65452e;
+    --color-accent: #b23a48;
+    --color-accent-hover: #8f2938;
+    --color-border: #d9c8bc;
+    --color-error: #a32132;
+    --font-body: Arial, sans-serif;
+    --font-heading: Georgia, serif;
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    --content-width: 1100px;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--color-page);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+header {
+    background: var(--color-surface);
+    color: var(--color-text);
+    padding: var(--space-md) 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+}
+header h1 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+header h1 img { width: 55px; height: 55px; object-fit: contain; }
+nav { display: flex; flex-wrap: wrap; gap: var(--space-md); }
+nav a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 1rem;
+}
+nav a:hover, nav a:focus-visible { color: var(--color-accent); text-decoration: underline; }
+a { color: var(--color-accent); }
+main {
+    max-width: var(--content-width);
+    margin: var(--space-xl) auto;
+    padding: var(--space-xl);
+    background: var(--color-surface);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgb(0 0 0 / 6%);
+    min-height: 350px;
+}
+main h2, main h3 { font-family: var(--font-heading); color: var(--color-heading); }
+main h2 { font-size: 2.25rem; margin-top: 0; }
+main p { font-size: 1.1rem; }
+footer {
+    background: var(--color-surface);
+    color: var(--color-text);
+    text-align: center;
+    padding: var(--space-md);
+    margin-top: var(--space-xl);
+    border-top: 1px solid var(--color-border);
+}
+button, input, select, textarea { font: inherit; }
+button, .order-button {
+    display: inline-block;
+    background: var(--color-accent);
+    color: white;
+    border: 0;
+    text-decoration: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 700;
+}
+button:hover, .order-button:hover { background: var(--color-accent-hover); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+.secondary-button { background: #6b5960; }
+.listing-controls, .form-field { display: grid; gap: var(--space-xs); margin: var(--space-md) 0; }
+.listing-controls { max-width: 520px; }
+input, select, textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    background: var(--color-page);
+    color: var(--color-text);
+}
+.product-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--space-md); }
+.product-list li { border: 1px solid var(--color-border); border-radius: 8px; padding: var(--space-md); background: var(--color-page); }
+.product-list h3 { margin-top: 0; }
+.status-line { padding: var(--space-xs) 0; font-weight: 700; }
+.field-error { color: var(--color-error); min-height: 1.2em; font-size: 0.95rem; }
+[aria-invalid="true"] { border: 2px solid var(--color-error); }
+.form-actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-md); }
+.form-note { font-size: 0.95rem; }
+.popover-area { margin-top: var(--space-lg); }
+[popover] {
+    max-width: min(90vw, 480px);
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    color: var(--color-text);
+    background: var(--color-surface);
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #211a1d;
+        --color-surface: #30252a;
+        --color-text: #f7e9e3;
+        --color-heading: #f0c9a8;
+        --color-accent: #ed8792;
+        --color-accent-hover: #c85c6a;
+        --color-border: #67515a;
+        --color-error: #ff9aa5;
+    }
+}
+@media (max-width: 650px) {
+    header { flex-direction: column; align-items: flex-start; padding: var(--space-md); }
+    nav { gap: var(--space-sm); }
+    main { margin: var(--space-md); padding: var(--space-md); }
+    main h2 { font-size: 1.8rem; }
+}
+
+
+/* Homepage news */
+#news-section { margin: var(--space-xl) 0; }
+#news { display: grid; gap: var(--space-md); }
+.news-item {
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-page);
+    transition: opacity 160ms ease;
+}
+.news-item[data-read="true"] { opacity: 0.48; }
+.news-item h3 { margin: 0.25rem 0; font-family: var(--font-heading); color: var(--color-heading); }
+.news-item p { margin: 0.5rem 0 1rem; }
+.news-item .news-date { font-size: 0.95rem; font-weight: 700; }
+.news-read-button { margin-top: var(--space-xs); }
+.news-error { color: var(--color-error); }
+
+
+/* Product dietary information */
+.dietary-legend { font-size: 0.95rem; }
+.dietary-marks { font-weight: 600; }

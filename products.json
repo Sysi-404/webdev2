@@ -1,0 +1,64 @@
+{
+  "products": [
+    {
+      "id": "voisilmapulla",
+      "name": "Voisilmäpullia",
+      "category": "pullat",
+      "allergens": [
+        "vehnä",
+        "maito",
+        "voi",
+        "kananmuna"
+      ],
+      "description": "Leipomon klassiset voisilmäpullat."
+    },
+    {
+      "id": "korvapuusti",
+      "name": "Korvapuusti",
+      "category": "pullat",
+      "allergens": [
+        "vehnä",
+        "maito",
+        "voi",
+        "kananmuna"
+      ],
+      "description": "Kanelinen pullasuosikki."
+    },
+    {
+      "id": "mansikkakakku",
+      "name": "Mansikkakakku",
+      "category": "kakut",
+      "allergens": [
+        "vehnä",
+        "maito",
+        "kananmuna"
+      ],
+      "description": "Raikas kakku juhliin."
+    },
+    {
+      "id": "suklaakakku",
+      "name": "Suklaakakku",
+      "category": "kakut",
+      "allergens": [
+        "vehnä",
+        "maito",
+        "kananmuna"
+      ],
+      "description": "Täyteläinen suklaakakku."
+    },
+    {
+      "id": "kahvi",
+      "name": "Kahvi",
+      "category": "juomat",
+      "allergens": [],
+      "description": "Tuoretta kahvia."
+    },
+    {
+      "id": "tee",
+      "name": "Tee",
+      "category": "juomat",
+      "allergens": [],
+      "description": "Valikoima teelaatuja."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuotteet | Leipomo-kahvila Voisilmä</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="src/main.js"></script>
+</head>
+<body>
+    <header>
+        <h1><img src="leipomo.png" alt=""> Voisilmä</h1>
+        <nav aria-label="Päänavigaatio">
+            <a href="index.html">Etusivu</a>
+            <a href="about.html">Tietoa meistä</a>
+            <a href="listing.html">Tuotteet</a>
+            <a href="contact.html">Yhteystiedot</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Tuotteet ja allergeenit</h2>
+        <p>Tutustu leipomon tuotteisiin. Voit hakea tuotteita nimellä tai kuvauksella, rajata tuoteryhmän ja järjestää listan.</p>\n        <p class="dietary-legend"><strong>Ruokavaliomerkinnät:</strong> L = laktoositon, M = maidoton, GL = gluteeniton. Merkinnät näytetään vain, jos tuotetieto sisältää ne.</p>
+        <section class="listing-controls" aria-label="Tuotteiden hakeminen ja lajittelu">
+            <label for="product-search">Hae tuotetta</label>
+            <input id="product-search" type="search" placeholder="Esim. pulla tai kahvi">
+            <label for="category-filter">Tuoteryhmä</label>
+            <select id="category-filter">
+                <option value="all">Kaikki tuoteryhmät</option>
+                <option value="pullat">Pullat</option>
+                <option value="kakut">Kakut</option>
+                <option value="juomat">Juomat</option>
+            </select>
+            <label for="product-sort">Järjestä</label>
+            <select id="product-sort">
+                <option value="name">Nimen mukaan</option>
+                <option value="category">Tuoteryhmän mukaan</option>
+            </select>
+            <button type="button" id="clear-filters">Tyhjennä rajaukset</button>
+        </section>
+        <p id="listing-status" class="status-line" role="status" aria-live="polite">Tuotteita ladataan…</p>
+        <ul id="product-list" class="product-list" aria-live="polite"></ul>
+        <p><a class="order-button" href="tilaus.html">Kakun tilaus</a></p>
+        <section class="popover-area">
+            <button type="button" popovertarget="allergen-help" popovertargetaction="toggle">Mitä allergeenit tarkoittavat?</button>
+            <div id="allergen-help" popover>
+                <h3>Allergeenit</h3>
+                <p>Tuotteen kohdalla luetellaan tiedossa olevat allergeenit. Jos sinulla on allergia tai erityisruokavalio, varmista tuotteen ainesosat henkilökunnaltamme ennen tilaamista.</p>
+                <button type="button" popovertarget="allergen-help" popovertargetaction="hide">Sulje</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Leipomo-kahvila Voisilmä</p>
+    </footer>
+</body>
+</html>
