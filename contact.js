@@ -61,7 +61,7 @@ form.addEventListener('submit', event => {
         return;
     }
     const data = Object.fromEntries(new FormData(form));
-    statusBox.textContent = `Viesti on valmis tarkistettavaksi. Aihe: ${data.subject}. Viestiä ei ole lähetetty.`;
+    statusBox.textContent = `Viesti on valmis (ready) tarkistettavaksi. Aihe: ${data.subject}. Viestiä ei ole lähetetty.`;
     localStorage.removeItem(storageKey);
 });
 form.addEventListener('input', event => {

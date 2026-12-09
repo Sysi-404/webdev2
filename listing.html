@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tuotteet | Leipomo-kahvila Voisilmä</title>
     <link rel="stylesheet" href="style.css">
-    <script src="listing.js" defer></script>
+    <script type="module" src="src/main.js"></script>
 </head>
 <body>
     <header>
@@ -37,8 +37,8 @@
             </select>
             <button type="button" id="clear-filters">Tyhjennä rajaukset</button>
         </section>
-        <p id="listing-status" class="status-line" role="status" aria-live="polite">Ladataan tuotteita…</p>
-        <ul id="product-list" class="product-list"></ul>
+        <p id="listing-status" class="status-line" role="status" aria-live="polite">Tuotteita ladataan…</p>
+        <ul id="product-list" class="product-list" aria-live="polite"></ul>
         <p><a class="order-button" href="tilaus.html">Kakun tilaus</a></p>
         <section class="popover-area">
             <button type="button" popovertarget="allergen-help" popovertargetaction="toggle">Mitä allergeenit tarkoittavat?</button>
