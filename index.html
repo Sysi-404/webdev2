@@ -1,46 +1,37 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leipomo-kahvila Voisilmä</title>
+    <title>Etusivu | Leipomo-kahvila Voisilmä</title>
     <link rel="stylesheet" href="style.css">
+    
 </head>
 <body>
-
     <header>
-    <h1>
-        <img src="leipomo.png" alt="Voisilmä logo">
-        Voisilmä
-    </h1>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+        <h1><img src="leipomo.png" alt=""> Voisilmä</h1>
+        <nav aria-label="Päänavigaatio">
+            <a href="index.html">Etusivu</a>
+            <a href="about.html">Tietoa meistä</a>
+            <a href="listing.html">Tuotteet</a>
+            <a href="contact.html">Yhteystiedot</a>
+        </nav>
     </header>
-
     <main>
         <h2>Leipomo-kahvila Voisilmä</h2>
         <p>Hei! Leipomo-kahvila Voisilmä sijaitsee Seinäjoen keskustassa. Leivomme kaiken täällä joka aamu.</p>
-        <p>Oheisilla sivuilla linkkien takana on lisätietoa meidän allergeeneistamme ja menustamme</p>
-            <section>
-        <h3>Aukioloajat</h3>
-
-        <ul>
-            <li>Maanantai - Perjantai: Kun hasan herää-16:30</li>
-            <li>Lauantai: 11-12:30</li>
-            <li>Sunnuntai: 13</li>
-        </ul>
-    </section>
+        <p>Tutustu tuotteisiimme ja niiden allergeeneihin tai ota meihin yhteyttä.</p>
+        <section aria-labelledby="opening-hours">
+            <h3 id="opening-hours">Aukioloajat</h3>
+            <ul>
+                <li>Maanantai–perjantai: 7.00–16.30</li>
+                <li>Lauantai: 11.00–12.30</li>
+                <li>Sunnuntai: suljettu</li>
+            </ul>
+        </section>
     </main>
-
     <footer>
-        <p>&copy; 2026 Leipomo Voisilmä</p>
+        <p>&copy; 2026 Leipomo-kahvila Voisilmä</p>
     </footer>
-
 </body>
 </html>

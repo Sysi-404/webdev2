@@ -1,37 +1,69 @@
-
 <!DOCTYPE html>
 <html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Yhteystiedot | Leipomo-kahvila Voisilmä</title>
     <link rel="stylesheet" href="style.css">
+    <script src="contact.js" defer></script>
 </head>
 <body>
-
     <header>
-    <h1>
-        <img src="leipomo.png" alt="Voisilmä logo">
-        Voisilmä
-    </h1>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+        <h1><img src="leipomo.png" alt=""> Voisilmä</h1>
+        <nav aria-label="Päänavigaatio">
+            <a href="index.html">Etusivu</a>
+            <a href="about.html">Tietoa meistä</a>
+            <a href="listing.html">Tuotteet</a>
+            <a href="contact.html">Yhteystiedot</a>
+        </nav>
     </header>
-
     <main>
         <h2>Ota yhteyttä</h2>
-        <p>Email: hassan@voisilmaleipomo.com</p>
-        <p>Phone: 040 420 691337</p>
+        <p>Sähköposti: <a href="mailto:hassan@voisilmaleipomo.com">hassan@voisilmaleipomo.com</a></p>
+        <p>Puhelin: <a href="tel:+35840420691337">040 420 691337</a></p>
+        <h3>Lähetä viesti</h3>
+        <form id="contact-form" novalidate>
+            <div class="form-field">
+                <label for="name">Nimi <span aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error">
+                <span class="field-error" id="name-error"></span>
+            </div>
+            <div class="form-field">
+                <label for="email">Sähköpostiosoite <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+                <span class="field-error" id="email-error"></span>
+            </div>
+            <div class="form-field">
+                <label for="phone">Puhelinnumero (vapaaehtoinen)</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9+() .-]{5,}" aria-describedby="phone-error">
+                <span class="field-error" id="phone-error"></span>
+            </div>
+            <div class="form-field">
+                <label for="subject">Aihe <span aria-hidden="true">*</span></label>
+                <select id="subject" name="subject" required aria-describedby="subject-error">
+                    <option value="">Valitse aihe</option>
+                    <option value="Tuotekysymys">Tuotekysymys</option>
+                    <option value="Kakkutilaus">Kakkutilaus</option>
+                    <option value="Palaute">Palaute</option>
+                    <option value="Muu asia">Muu asia</option>
+                </select>
+                <span class="field-error" id="subject-error"></span>
+            </div>
+            <div class="form-field">
+                <label for="message">Viesti <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="6" required minlength="10" maxlength="1500" aria-describedby="message-error"></textarea>
+                <span class="field-error" id="message-error"></span>
+            </div>
+            <div class="form-actions">
+                <button type="submit">Tarkista viesti</button>
+                <button type="reset" class="secondary-button">Tyhjennä lomake</button>
+            </div>
+            <p id="form-status" class="status-line" role="status" aria-live="polite"></p>
+        </form>
+        <p class="form-note">Lomake tallentaa keskeneräisen luonnoksen tähän selaimeen. Viestiä ei lähetetä palvelimelle.</p>
     </main>
-
     <footer>
-        <p>&copy; 2026 Leipomo Voisilmä</p>
+        <p>&copy; 2026 Leipomo-kahvila Voisilmä</p>
     </footer>
-
 </body>
 </html>
