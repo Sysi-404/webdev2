@@ -1,0 +1,14 @@
+# Kahvila Kaarna
+
+Kahvila Kaarna is a fictional café created for SEAMK web programming coursework.
+
+## Main pages
+- Home: the café, food and today's menu.
+- Our story: background, people and ingredients.
+- Contact: opening hours, address and contact details.
+
+## Location
+Rantakatu 12, 60100 Seinäjoki, Finland.
+
+## Note
+The café and its contact details are fictional demonstration content. The menu is loaded from the local menu.json file.
