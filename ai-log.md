@@ -22,3 +22,5 @@
 - API-virhe näytetään vain uutisalueella, jotta muu etusivu toimii normaalisti.
 - Testisimulaatiot `?simulate=new` ja `?simulate=500` välitetään uutis-API:lle.
 - Asiakasnumerona käytetään projektin nykyistä CUSTOMER-asetusta src/config.js-tiedostosta (0); tämä on kurssin Kahvila Kaarna -esimerkkitunnus ja tulee vaihtaa, jos Voisilmälle on annettu eri tunnus.
+
+- Päivitin uutis- ja tuote-API:n asiakasnumeroksi 9 käyttäjän antaman tiedon perusteella.

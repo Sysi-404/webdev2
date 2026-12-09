@@ -1,4 +1,4 @@
-import { CUSTOMER } from './config.js';
+import { API_BASE_URL, CUSTOMER } from './config.js';
 
 const newsContainer = document.querySelector('#news');
 const storageKey = 'voisilma-read-news';
@@ -78,7 +78,7 @@ async function loadNews() {
     loading.textContent = 'Uutisia ladataan...';
     newsContainer.replaceChildren(loading);
 
-    const url = new URL('/briefer/api/v1/news', 'https://vectorsigma.org');
+    const url = new URL('api/v1/news', `${API_BASE_URL}/`);
     url.searchParams.set('customer', String(CUSTOMER));
     url.searchParams.set('lang', 'fi');
 

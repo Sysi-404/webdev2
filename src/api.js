@@ -1,7 +1,7 @@
 import { API_BASE_URL, API_ITEMS_PATH, CUSTOMER, TEST } from './config.js';
 
 function buildItemsUrl() {
-  const url = new URL(API_ITEMS_PATH, API_BASE_URL);
+  const url = new URL(API_ITEMS_PATH.replace(/^\\//, ''), API_BASE_URL.endsWith('/') ? API_BASE_URL : `${API_BASE_URL}/`);
   url.searchParams.set('customer', String(CUSTOMER));
   url.searchParams.set('limit', '100');
 
