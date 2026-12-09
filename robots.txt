@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sysi-404.github.io/seo-base-1/sitemap.xml
+Sitemap: https://sysi-404.github.io/webdev2/sitemap.xml

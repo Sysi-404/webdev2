@@ -1,64 +1,55 @@
-# E5 · Kahvila Kaarna, findable and published
+# Leipomo-kahvila Voisilmä
 
-This folder contains the completed E5 implementation based on the supplied
-`seo-base-1.zip` starter and the SEAMK Lecture 10 instructions.
+## Sivuston käynnistäminen
 
-## Included
+Avaa projektikansio VS Codessa ja käynnistä paikallinen palvelin (esim. Live Server).
+Älä avaa HTML-tiedostoa suoraan `file://`-osoitteesta, koska JavaScript-moduulit ja
+`fetch` tarvitsevat HTTP-palvelimen.
 
-- Unique page titles and meta descriptions on `index.html`, `about.html` and `contact.html`.
-- Open Graph title, description, full image URL, page URL and website type on all three pages.
-- SVG, ICO and Apple touch icon favicon references.
-- `robots.txt` and `sitemap.xml` with the three real pages (not `404.html`).
-- A `404.html` page with inline CSS and absolute GitHub Pages links, so it works at nested invalid URLs.
-- GitHub Actions workflow: HTML validation and a no-lorem-ipsum check run before deployment.
-- Optional `llms.txt`.
-- Existing menu, pages, styling and image assets retained.
+Pääsivut: `index.html`, `about.html`, `listing.html` ja `contact.html`.
 
-## Important: verify the GitHub Pages address
+## E4: tuotteet rajapinnasta
 
-The metadata and sitemap currently use:
+Tuotelista haetaan `src/api.js`-moduulissa osoitteesta
+`https://vectorsigma.org/briefer/api/v1/items`. `src/config.js` määrittää
+`CUSTOMER = 7`, ja pyyntö sisältää parametrit `customer=7` ja `limit=100`.
+Sama asiakasnumeroa käyttävä asetustiedosto on käytössä myös etusivun uutisrajapinnassa.
 
-`https://sysi-404.github.io/seo-base-1/`
+Listaussivun tilarivi kertoo latauksesta, tyhjästä tuloksesta ja virheistä.
+HTTP 429 näyttää kiire-/uudelleenyritysviestin, muut HTTP-virheet kertovat
+latauksen epäonnistumisesta. Virhetilassa käyttäjä voi yrittää uudelleen.
 
-This matches the GitHub username found in the repository URL you shared (`sysi-404`)
-and the exercise repository name (`seo-base-1`). If your actual Pages repository
-has a different name, replace `https://sysi-404.github.io/seo-base-1/` in the three HTML files, `404.html`,
-`robots.txt`, and `sitemap.xml`.
+### E4-tilojen testaaminen
 
-## Publish
+Kurssin luennon 8 sivujen 38–43 mukaan testaa ainakin hidas vastaus, tyhjä lista,
+HTTP 429 ja HTTP 500. Testitilaa voi välittää sivun osoitteessa esimerkiksi
+`?simulate=slow`, `?simulate=empty`, `?simulate=429` tai `?simulate=500`.
+Sivu välittää tämän parametrin API-pyynnölle. Poista `simulate` ja `mode`
+selaimen osoiteriviltä ennen lopullista E4-tagin luomista.
 
-1. Create a **public** GitHub repository named `seo-base-1` under `sysi-404`
-   (or change the URLs above if using another owner/repository).
-2. Push this folder's contents to its `main` branch.
-3. In GitHub, open **Settings → Pages → Build and deployment → Source** and
-   select **GitHub Actions**.
-4. Open **Actions** and check that **Publish site** completes successfully.
+## Tallennus ja saavutettavuus
 
-## Check the site
+Listaussivun haku-, suodatus- ja lajitteluasetukset tallennetaan localStorageen.
+Yhteydenottolomakkeen keskeneräinen luonnos tallennetaan selaimeen. Lomake näyttää
+kenttäkohtaiset virheet, yhdistää ne `aria-describedby`-attribuutilla ja siirtää
+fokuksen ensimmäiseen virheelliseen kenttään. Viestiä ei lähetetä palvelimelle.
 
-- Open `/sitemap.xml` and confirm it lists the three pages.
-- Open `/robots.txt` and check its sitemap URL.
-- Open `/old/menu/` on the published site to test the custom 404 page.
-- Share the home page URL in a chat to inspect its Open Graph preview. Preview
-  services cache results; try adding `?v=2` when retesting.
-- The GitHub Actions workflow checks HTML and fails if `lorem ipsum` appears
-  in an HTML file. The intentional failure exercise is not left in the final
-  version, so the finished workflow can pass.
 
-## GitHub Pages robots.txt note
+## E5: hakukonenäkyvyys ja julkaisu
 
-For a project site, GitHub Pages serves this file at
-`/seo-base-1/robots.txt`, while crawler conventions normally look for
-`/robots.txt` at the host root. The file is included as requested by the
-course exercise; this limitation is not solved by placing it in the project
-repository.
+- Sivujen otsikot, kuvaukset, Open Graph -tiedot ja canonical-osoitteet on määritelty suomenkielisille sivuille.
+- Brändätyt favicon-tiedostot: `favicon.svg`, `favicon.ico` ja `apple-touch-icon.png`.
+- `robots.txt`, `sitemap.xml`, `404.html` ja `llms.txt` kuuluvat Leipomo-kahvila Voisilmän sivustolle.
+- GitHub Actions julkaisee sivuston `main`-haaran päivityksistä GitHub Pagesiin.
 
-## Local preview
+Sivuston julkaisuosoite: `https://sysi-404.github.io/webdev2/`.
 
-Open this folder in VS Code and use Live Server, or run:
+GitHubissa valitse **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-```bash
-python -m http.server 8000
-```
+## Lomakkeet
 
-Then visit `http://localhost:8000`.
+`contact.html` + `contact.js` sisältävät yhteydenottolomakkeen validoinnin, kenttäkohtaiset virheet ja keskeneräisen luonnoksen tallennuksen. `tilaus.html` sisältää alkuperäisen kakun tilauspyyntölomakkeen ja päivämäärätarkistukset. Lomakkeet ovat esikatselu-/tilauspyyntölomakkeita eivätkä lähetä tietoja palvelimelle.
+
+## Tuoterajapinta
+
+Asiakasnumero on `7` tiedostossa `src/config.js`. Tuotehaku käyttää osoitetta `https://vectorsigma.org/briefer/api/v1/items` sekä parametreja `customer=7` ja `limit=100`.

@@ -21,6 +21,12 @@
 - Lisäsin uutiskohtaisen luetuksi merkinnän, data-id/data-read-attribuutit ja localStorage-tallennuksen.
 - API-virhe näytetään vain uutisalueella, jotta muu etusivu toimii normaalisti.
 - Testisimulaatiot `?simulate=new` ja `?simulate=500` välitetään uutis-API:lle.
-- Asiakasnumerona käytetään projektin nykyistä CUSTOMER-asetusta src/config.js-tiedostosta (0); tämä on kurssin Kahvila Kaarna -esimerkkitunnus ja tulee vaihtaa, jos Voisilmälle on annettu eri tunnus.
+- Tuote- ja uutisrajapinta käyttävät Voisilmä-projektin asiakasnumeroa 7 (`src/config.js`).
 
-- Päivitin uutis- ja tuote-API:n asiakasnumeroksi 9 käyttäjän antaman tiedon perusteella.
+- Aiempi asiakasnumero 9 korjattiin käyttäjän vahvistamaan Voisilmä-asiakasnumeroon 7 sekä tuote- että uutisrajapinnassa.
+
+
+## 9.12.2026 – E5 ja alkuperäisen Voisilmä-sivuston säilyttäminen
+- E5:n SEO-metatiedot, Open Graph -tiedot, faviconit, robots.txt, sitemap.xml, llms.txt, 404-sivu ja GitHub Pages -julkaisutyönkulku lisättiin alkuperäisen Voisilmä-sivuston päälle.
+- Sivuston alkuperäisiä suomenkielisiä sisältöjä, yhteydenottolomaketta, kakun tilauspyyntölomaketta ja API-moduuleja ei korvattu toisen esimerkkisivuston sisällöllä.
+- Tuote- ja uutis-API:n asiakasnumero on 7.

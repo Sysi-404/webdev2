@@ -1,77 +1,56 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="fi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kahvila Kaarna · coffee and lunch in Seinäjoki</title>
-  <meta name="description" content="Coffee, fresh buns and weekday lunch in a welcoming old wooden house in Seinäjoki. Visit Kahvila Kaarna for soup, pastries and a summer terrace.">
-  <meta property="og:title" content="Kahvila Kaarna · coffee and lunch in Seinäjoki">
-  <meta property="og:description" content="Coffee, fresh buns and weekday lunch in a welcoming old wooden house in Seinäjoki. Visit Kahvila Kaarna for soup, pastries and a summer terrace.">
-  <meta property="og:image" content="https://sysi-404.github.io/seo-base-1/images/share.jpg">
-  <meta property="og:url" content="https://sysi-404.github.io/seo-base-1/">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <script>document.documentElement.classList.replace('no-js', 'js');</script>
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="js/menu.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Leipomo-kahvila Voisilmä Seinäjoella leipoo tuoreita voisilmäpullia ja muita herkkuja joka päivä. Tutustu tuotteisiin, allergeeneihin ja ajankohtaisiin uutisiin.">
+    <meta property="og:title" content="Leipomo-kahvila Voisilmä – tuoreet leivonnaiset Seinäjoella">
+    <meta property="og:description" content="Leipomo-kahvila Voisilmä Seinäjoella leipoo tuoreita voisilmäpullia ja muita herkkuja joka päivä. Tutustu tuotteisiin, allergeeneihin ja ajankohtaisiin uutisiin.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sysi-404.github.io/webdev2/">
+    <meta property="og:image" content="https://sysi-404.github.io/webdev2/images/voisilma-share.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://sysi-404.github.io/webdev2/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Leipomo-kahvila Voisilmä – tuoreet leivonnaiset Seinäjoella</title>
+    <link rel="stylesheet" href="style.css">
+    
 </head>
 <body>
-  <header>
-    <p class="logo"><a href="index.html">Kahvila Kaarna</a></p>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="about.html">Our story</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+    <header>
+        <h1><img src="leipomo.png" alt=""> Voisilmä</h1>
+        <nav aria-label="Päänavigaatio">
+            <a href="index.html">Etusivu</a>
+            <a href="about.html">Tietoa meistä</a>
+            <a href="listing.html">Tuotteet</a>
+            <a href="contact.html">Yhteystiedot</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Leipomo-kahvila Voisilmä</h2>
+        <p>Hei! Leipomo-kahvila Voisilmä sijaitsee Seinäjoen keskustassa. Leivomme kaiken täällä joka aamu.</p>
+        <p>Tutustu tuotteisiimme ja niiden allergeeneihin tai ota meihin yhteyttä.</p>
 
-  <main>
-    <section class="hero">
-      <img src="images/kaarna-hero.webp" width="1600" height="1200" fetchpriority="high" alt="Inside Kahvila Kaarna: a glass counter full of pastries and morning light through tall windows">
-      <div class="hero__text">
-        <h1>Coffee and lunch in an old wooden house</h1>
-        <p>Buns baked every morning, soup at lunchtime, and a terrace for summer evenings.</p>
-      </div>
-    </section>
+        <section id="news-section" aria-labelledby="news-heading">
+            <h2 id="news-heading">Ajankohtaista</h2>
+            <div id="news" aria-live="polite" aria-busy="true">
+                <p>Uutisia ladataan...</p>
+            </div>
+        </section>
 
-    <section id="menu" aria-labelledby="menu-title">
-      <h2 id="menu-title">Today’s menu</h2>
-
-      <div class="filters" role="group" aria-label="Show only">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="vegan" aria-pressed="false">Vegan</button>
-        <button type="button" data-filter="gluten-free" aria-pressed="false">Gluten-free</button>
-        <button type="button" data-filter="lactose-free" aria-pressed="false">Lactose-free</button>
-      </div>
-
-      <p id="menu-status" role="status">Today’s menu is on the board by the counter. Call <a href="tel:+35861234567">06&nbsp;123&nbsp;4567</a> to ask what’s on.</p>
-      <ul id="menu-list" class="cards"></ul>
-    </section>
-
-    <section class="gallery" aria-label="From the kitchen">
-      <figure>
-        <img src="images/kaarna-buns.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Cinnamon buns with pearl sugar on a wooden board">
-        <figcaption>Korvapuusti, baked every morning at six</figcaption>
-      </figure>
-      <figure>
-        <img src="images/kaarna-soup.webp" width="1000" height="750" loading="lazy" decoding="async" alt="A bowl of salmon soup with dill, and rye bread with butter">
-        <figcaption>Salmon soup, Tuesdays and Fridays</figcaption>
-      </figure>
-    </section>
-
-    <section id="terrace" aria-labelledby="terrace-title">
-      <h2 id="terrace-title">The terrace</h2>
-      <img src="images/kaarna-terrace.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="The café terrace with wooden tables among birch trees, evening sun over the fields">
-      <p>Open from May to September when the weather allows. Dogs welcome. <a href="contact.html">Opening hours and how to find us</a></p>
-    </section>
-  </main>
-
-  <footer>
-    <p>Kahvila Kaarna is a fictional café made for the SEAMK web courses. The photos are AI-generated.</p>
-  </footer>
+        <section aria-labelledby="opening-hours">
+            <h3 id="opening-hours">Aukioloajat</h3>
+            <ul>
+                <li>Maanantai–perjantai: 7.00–16.30</li>
+                <li>Lauantai: 11.00–12.30</li>
+                <li>Sunnuntai: suljettu</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Leipomo-kahvila Voisilmä</p>
+    </footer>
+    <script type="module" src="src/news.js"></script>
 </body>
 </html>

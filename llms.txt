@@ -1,14 +1,16 @@
-# Kahvila Kaarna
+# Leipomo-kahvila Voisilmä
 
-Kahvila Kaarna is a fictional café created for SEAMK web programming coursework.
+Leipomo-kahvila Voisilmä on Seinäjoella toimiva leipomo. Sivuston sisältö ja käyttöliittymä ovat suomeksi.
 
-## Main pages
-- Home: the café, food and today's menu.
-- Our story: background, people and ingredients.
-- Contact: opening hours, address and contact details.
+## Sivut
+- Etusivu: index.html
+- Tietoa meistä: about.html
+- Tuotteet ja allergeenit: listing.html
+- Yhteystiedot ja yhteydenottolomake: contact.html
+- Kakun tilauspyyntö: tilaus.html
 
-## Location
-Rantakatu 12, 60100 Seinäjoki, Finland.
+## Tuotteet
+Tuotelista haetaan rajapinnasta. Rajapinnan asetukset ovat src/config.js-tiedostossa.
 
-## Note
-The café and its contact details are fictional demonstration content. The menu is loaded from the local menu.json file.
+## Lomakkeet
+Yhteydenottolomake tarkistaa kentät ja tallentaa keskeneräisen luonnoksen selaimen localStorageen. Kakun tilauslomake tarkistaa pakolliset tiedot ja päivämäärät. Lomakkeet eivät tässä versiossa lähetä tietoja palvelimelle.

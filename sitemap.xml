@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sysi-404.github.io/seo-base-1/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://sysi-404.github.io/webdev2/</loc>
+    <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://sysi-404.github.io/seo-base-1/about.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://sysi-404.github.io/webdev2/about.html</loc>
+    <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://sysi-404.github.io/seo-base-1/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://sysi-404.github.io/webdev2/listing.html</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://sysi-404.github.io/webdev2/contact.html</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://sysi-404.github.io/webdev2/tilaus.html</loc>
+    <changefreq>monthly</changefreq>
   </url>
 </urlset>
