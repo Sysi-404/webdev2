@@ -3,7 +3,7 @@
 // Replace it if your teacher has assigned Voisilma a different customer ID.
 export const API_BASE_URL = 'https://vectorsigma.org/briefer';
 export const API_ITEMS_PATH = '/api/v1/items';
-export const CUSTOMER = 0;
+export const CUSTOMER = 9;
 
 // Keep empty for normal use. For E4 testing use: slow, empty, 429 or 500.
 // Remove URL simulation parameters before the final E4 tag.
