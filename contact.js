@@ -3,7 +3,6 @@
 const form = document.querySelector('#contact-form');
 const statusBox = document.querySelector('#form-status');
 const storageKey = 'voisilma-contact-draft';
-const ownerEmail = 'hassan@voisilmaleipomo.com';
 const fields = [...form.querySelectorAll('input, select, textarea')];
 
 function errorMessageFor(field) {
@@ -62,20 +61,8 @@ form.addEventListener('submit', event => {
         return;
     }
     const data = Object.fromEntries(new FormData(form));
-    const subject = `Yhteydenotto Voisilmältä: ${data.subject}`;
-    const body = [
-        `Nimi: ${data.name}`,
-        `Sähköposti: ${data.email}`,
-        `Puhelin: ${data.phone || 'Ei annettu'}`,
-        `Aihe: ${data.subject}`,
-        '',
-        'Viesti:',
-        data.message
-    ].join('\n');
-    const mailto = `mailto:${ownerEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    statusBox.textContent = `Sähköpostiohjelmasi avataan. Viesti on osoitettu omistajalle (${ownerEmail}). Tarkista viesti ja paina sähköpostiohjelmassa Lähetä.`;
+    statusBox.textContent = `Viesti on valmis (ready) tarkistettavaksi. Aihe: ${data.subject}. Viestiä ei ole lähetetty.`;
     localStorage.removeItem(storageKey);
-    window.location.href = mailto;
 });
 form.addEventListener('input', event => {
     const field = event.target;

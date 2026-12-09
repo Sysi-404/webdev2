@@ -13,3 +13,12 @@
 - E4: listaussivu hakee tuotteet API-rajapinnasta, näyttää lataus-, tyhjä- ja virhetilan sekä käsittelee HTTP 429 -tilanteen erikseen. Lisäsin uudelleenyrityksen.
 - E4:n API-polku on `/api/v1/items?limit=100`. Erillisen API-palvelimen osoitetta ei ollut mukana toimitetussa luento-PDF:ssä; jos kurssin js-base-4/README ilmoittaa palvelimen, se pitää asettaa `src/config.js`-tiedostoon.
 - Lisäsin ohjeet neljän testitilan kokeilemiseen README-tiedostoon. Simulointiparametrit tulee poistaa ennen lopullista E4-tagiä.
+
+
+## 9.12.2026 – Live-tehtävä
+- Lisäsin etusivulle Ajankohtaista-osion, joka hakee kolme uusinta uutista kurssin uutis-API:sta.
+- Uutisten otsikko ja teksti asetetaan textContent-ominaisuudella; päivämäärä muotoillaan muotoon p.k.vvvv.
+- Lisäsin uutiskohtaisen luetuksi merkinnän, data-id/data-read-attribuutit ja localStorage-tallennuksen.
+- API-virhe näytetään vain uutisalueella, jotta muu etusivu toimii normaalisti.
+- Testisimulaatiot `?simulate=new` ja `?simulate=500` välitetään uutis-API:lle.
+- Asiakasnumerona käytetään projektin nykyistä CUSTOMER-asetusta src/config.js-tiedostosta (0); tämä on kurssin Kahvila Kaarna -esimerkkitunnus ja tulee vaihtaa, jos Voisilmälle on annettu eri tunnus.
